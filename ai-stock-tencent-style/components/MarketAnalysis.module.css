@@ -1,0 +1,43 @@
+.marketAnalysis {
+  margin: 16px 0 24px;
+  padding: 16px;
+  background: #fff;
+}
+
+.referenceHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+  color: #999;
+  margin-bottom: 12px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.dropdown {
+  font-size: 10px;
+  color: #ccc;
+}
+
+.title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 12px;
+}
+
+.content {
+  font-size: 14px;
+  color: #666;
+  line-height: 1.8;
+}
+
+.content p {
+  margin-bottom: 12px;
+}
+
+.content p:last-child {
+  margin-bottom: 0;
+}
+

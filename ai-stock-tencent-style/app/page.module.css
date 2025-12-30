@@ -1,0 +1,118 @@
+.container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  padding-bottom: 70px;
+  max-width: 480px;
+  margin: 0 auto;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+}
+
+.main {
+  flex: 1;
+  padding: 0 16px;
+}
+
+.disclaimer {
+  margin: 24px 0;
+  padding: 12px 16px;
+  background: #f5f5f5;
+  border-radius: 8px;
+}
+
+.disclaimer p {
+  font-size: 12px;
+  color: #999;
+  line-height: 1.6;
+}
+
+.feedback {
+  margin: 16px 0 24px;
+  display: flex;
+  justify-content: center;
+}
+
+.feedbackIcons {
+  display: flex;
+  gap: 24px;
+}
+
+.feedbackBtn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #f5f5f5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  transition: background 0.2s;
+}
+
+.feedbackBtn:active {
+  background: #e0e0e0;
+}
+
+.suggestions {
+  margin: 24px 0;
+  padding: 16px;
+  background: #fafafa;
+  border-radius: 8px;
+}
+
+.suggestionsTitle {
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 12px;
+}
+
+.suggestionsList {
+  margin-bottom: 16px;
+}
+
+.suggestionsList li {
+  font-size: 14px;
+  color: #666;
+  padding: 8px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.suggestionsList li:last-child {
+  border-bottom: none;
+}
+
+.inputArea {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #fff;
+  border-radius: 20px;
+  padding: 8px 16px;
+  border: 1px solid #e0e0e0;
+}
+
+.messageInput {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 14px;
+  color: #333;
+  background: transparent;
+}
+
+.messageInput::placeholder {
+  color: #999;
+}
+
+.micBtn {
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  background: transparent;
+}
+
